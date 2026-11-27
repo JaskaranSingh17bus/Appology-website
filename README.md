@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌸 Soft Pastel Apology Website
 
 A lovingly crafted, interactive apology website in a **baby pink & peach** pastel aesthetic, designed with emotional maturity, warm UX micro-interactions, custom vector illustrations, and responsive layout.
@@ -53,3 +54,6 @@ Then visit: `http://localhost:8080` in your browser.
 If you want to send her a live link on WhatsApp, Instagram, or iMessage:
 1. **GitHub Pages**: Create a free GitHub repository, push these 3 files, and enable GitHub Pages in repo Settings -> Pages.
 2. **Netlify Drop / Vercel**: Drag and drop the `apology-website` folder onto [app.netlify.com/drop](https://app.netlify.com/drop) for an instant live `.netlify.app` URL.
+=======
+# Appology-website
+>>>>>>> 3d67e35d3cc3376d3bf5b9cb6081dc2ae75bcbda
